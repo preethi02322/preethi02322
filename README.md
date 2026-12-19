@@ -59,3 +59,4 @@ I am a Computer Science and Engineering graduate (B.Tech, 2026) from **Malla Red
   <img src="https://github-readme-stats.vercel.app/api?username=preethi02322&show_icons=true&theme=tokyonight&hide_border=true" alt="preethi02322's GitHub Stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=preethi02322&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" height="165" />
 </p>
+
