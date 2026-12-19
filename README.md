@@ -50,3 +50,12 @@ I am a Computer Science and Engineering graduate (B.Tech, 2026) from **Malla Red
 - **Hemo Connect** — Web application connecting donors, recipients, hospitals, and blood banks with donor registration, blood search, request handling, and hospital inventory management.
 - **Harvest Metrics** — Agriculture-focused web application built with Python, Flask, SQLite, HTML, CSS, and JavaScript for collecting, managing, and analyzing farm-related metrics.
 - **Portfolio Website** — Personal portfolio built with HTML, CSS, and JavaScript: [preethi02322/portfolio](https://github.com/preethi02322/portfolio)
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=preethi02322&show_icons=true&theme=tokyonight&hide_border=true" alt="preethi02322's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=preethi02322&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" height="165" />
+</p>
